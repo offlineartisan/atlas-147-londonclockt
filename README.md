@@ -1,10 +1,16 @@
 # atlas-147-londonclockt
 
-Polyrhythm MIDI clock/pattern generator plugin
+**Cross clock** · Clock multiple rhythms from one transport.
+
+![Atlas 147 Cross clock CLAP editor with Cycles, Offset, Length and Accent controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [morukutsu/LondonClockT](https://github.com/morukutsu/LondonClockT) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Polyrhythm MIDI clock/pattern generator plugin
 
 ## Download (Linux & macOS CLAP)
 
